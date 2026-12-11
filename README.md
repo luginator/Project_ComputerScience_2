@@ -1,2 +1,4 @@
-# Project_ComputerScience_2
-compsci project
+Project Computer Science 2
+
+ ensert readme
+ 
