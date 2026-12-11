@@ -1,4 +1,5 @@
 Project Computer Science 2
-
- ensert readme
+ 
+ ensert readme*
+ simple inventory stuff
  
